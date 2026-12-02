@@ -1,0 +1,8 @@
+﻿.env
+venv/
+__pycache__/
+node_modules/
+dist/
+data/uploads/
+data/vectorstores/
+data/registry.json

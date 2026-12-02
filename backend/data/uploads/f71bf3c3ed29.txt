@@ -1,0 +1,8 @@
+Vector– AI-Powered Career Preparation Platform | Next.js, TypeScript, Prisma, PostgreSQL, Clerk, Gemini APILive | GitHub– Built and deployed a full-stack web app on Vercel that converts curated YouTube playlists into structured, paced daily learning
+roadmaps for placement preparation.– Integrated the Gemini API to tag playlist videos by topic and generate per-topic practice questions, and used the YouTube Data
+API v3 to resolve video metadata.– Designed a scheduler that splits Learning, Practice and Revision tasks across a 7-day plan, with a streak system, progress heatmap
+and badge rewards to keep users consistent.
+Brain Tumor Prediction System | Python, TensorFlow/Keras, OpenCV, FastAPI, React
+GitHub– Developed a web app where users upload brain MRI scans and a transfer-learning CNN predicts tumor presence with a confidence
+score, using OpenCV and NumPy for preprocessing and a React frontend with PostgreSQL-backed history.– Achieved 95% training and 89% testing accuracy on a multi-class MRI dataset of 7,200 images across 4 classes.– Applied Grad-CAM to generate heatmaps that highlight the regions of the scan influencing the prediction, improving interpretabil
+ity
